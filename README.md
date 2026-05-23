@@ -1,5 +1,8 @@
-## Hi there 👋
-
+## SSSCFW
+- Discord BOT
+- MinecraftのMod/Plugin
+- Godot Engineでゲーム開発
+- その他 Webアプリ等
 <!--
 **SSSCFW/SSSCFW** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
